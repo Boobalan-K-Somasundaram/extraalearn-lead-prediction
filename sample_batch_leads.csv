@@ -1,0 +1,11 @@
+ID,age,current_occupation,first_interaction,profile_completed,website_visits,time_spent_on_website,page_views_per_visit,last_activity,print_media_type1,print_media_type2,digital_media,educational_channels,referral
+EXT2474,31,Professional,Mobile App,Medium,2,2065,2.179,Phone Activity,No,No,No,No,No
+EXT1755,57,Unemployed,Website,High,8,90,2.168,Phone Activity,No,No,No,No,No
+EXT1786,23,Student,Website,High,7,1675,2.231,Email Activity,No,No,No,No,No
+EXT843,51,Professional,Website,High,2,541,3.235,Phone Activity,No,No,No,No,No
+EXT366,57,Professional,Mobile App,High,6,583,2.049,Website Activity,No,No,No,No,No
+EXT3032,32,Unemployed,Mobile App,High,4,352,0.323,Website Activity,No,No,No,Yes,No
+EXT4591,38,Professional,Mobile App,Medium,7,420,0.224,Email Activity,No,No,No,No,No
+EXT3196,21,Student,Website,Medium,7,357,5.217,Email Activity,No,No,No,No,No
+EXT1513,44,Professional,Mobile App,Medium,0,0,0.0,Email Activity,No,No,No,No,No
+EXT2816,55,Professional,Mobile App,Medium,1,348,4.005,Email Activity,No,No,No,No,No
